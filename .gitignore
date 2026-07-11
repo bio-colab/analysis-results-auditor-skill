@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.json
+!package.json
+.DS_Store
+unpacked/
+out.docx
