@@ -2,18 +2,21 @@
 
 # 📊 مِحَكّ التحليل والنتائج — Analysis & Results Auditor
 
+> 🧠 بطاقة الدماغ (Obsidian): [[_brain/hubs/analysis-results|analysis-results]] · [[_brain/00-HOME|HOME]]
+
+
 مهارة [Claude Skill](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) متخصّصة في **تدقيق تحليل البحث العلمي ونتائجه** — للرسائل والأطاريح العربية والعراقية أساساً، والبحوث التجريبية منها خاصة.
 
 مهمّتها الواحدة:
 
 > **كشف الفجوة بين ما يستنتجه البحث وما تسنده أدلّته المعروضة فعلاً — رقماً، وشاهداً، واستدلالاً — ثم إرشاد الإصلاح دون اختلاق تحليل ولا اتهام باحث بتلاعب.**
 
-هي الحلقة الثالثة في ثلاثيّة تدقيق أكاديميّ تحت [bio-colab](https://github.com/bio-colab)، لا تكرّر أختيها بل تكمّلهما:
+هي الحلقة الثالثة في مجموعة **مِحَكّ (MIHAKK)** للتدقيق الأكاديميّ تحت [bio-colab](https://github.com/bio-colab) — تسع مهاراتٍ يقودها `audit-orchestrator` — لا تكرّر أخواتها بل تكمّلهنّ، وأقربُ أختيها إليها:
 
 | المهارة | تدقّق | السؤال الحاكم |
 |---------|-------|----------------|
-| [`methodology-auditor`](https://github.com/bio-colab) — مِحَكّ المنهجية | المنهج | هل نُفِّذ المنهج المُعلَن، وهل السلسلة متّسقة؟ |
-| [`citation-auditor`](https://github.com/bio-colab) — مِحَكّ المصادر | المصادر | على أيّ مصادر استند، وهل توجد ونظامها سليم؟ |
+| [`methodology-auditor`](https://github.com/bio-colab/methodology-auditor-skill) — مِحَكّ المنهجية | المنهج | هل نُفِّذ المنهج المُعلَن، وهل السلسلة متّسقة؟ |
+| [`citation-auditor`](https://github.com/bio-colab/citation-auditor-skill) — مِحَكّ المصادر | المصادر | على أيّ مصادر استند، وهل توجد ونظامها سليم؟ |
 | **`analysis-results-auditor`** — مِحَكّ التحليل والنتائج | **التحليل والنتائج** | **هل التحليل صحيح، وهل النتائج تتبع الأدلّة المعروضة؟** |
 
 ---
